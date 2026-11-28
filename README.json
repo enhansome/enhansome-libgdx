@@ -112,7 +112,7 @@
                 "open_issues": 8,
                 "owner": "libgdx",
                 "repo": "gdx-controllers",
-                "stars": 86,
+                "stars": 87,
                 "topics": [
                   "android",
                   "gamecontroller-framework",
@@ -523,8 +523,8 @@
                 "id": 188758773,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-24T09:39:47Z",
-                "open_issues": 22,
+                "last_commit": "2026-11-28T09:52:05Z",
+                "open_issues": 21,
                 "owner": "libgdx",
                 "repo": "gdx-liftoff",
                 "stars": 696,
@@ -1529,10 +1529,10 @@
             "language": null,
             "license": "CC-BY-SA-4.0",
             "last_commit": "2026-09-23T10:50:49Z",
-            "open_issues": 57,
+            "open_issues": 55,
             "owner": "akullpp",
             "repo": "awesome-java",
-            "stars": 49659,
+            "stars": 49658,
             "topics": [
               "awesome",
               "awesome-list"
@@ -1552,11 +1552,11 @@
             "id": 21958186,
             "language": "Markdown",
             "license": "MIT",
-            "last_commit": "2026-11-27T13:08:35Z",
+            "last_commit": "2026-11-28T02:45:02Z",
             "open_issues": 1,
             "owner": "ellisonleao",
             "repo": "magictools",
-            "stars": 17886,
+            "stars": 17892,
             "topics": [
               "art",
               "awesome",
@@ -1591,7 +1591,7 @@
             "language": "Kotlin",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T02:44:55Z",
-            "open_issues": 35,
+            "open_issues": 36,
             "owner": "Heapy",
             "repo": "awesome-kotlin",
             "stars": 11421,
@@ -1622,7 +1622,7 @@
             "open_issues": 6,
             "owner": "0xFA11",
             "repo": "MultiplayerNetworkingResources",
-            "stars": 8800,
+            "stars": 8799,
             "topics": [
               "cpp",
               "csharp",
@@ -1661,7 +1661,7 @@
             "language": null,
             "license": "CC-BY-SA-4.0",
             "last_commit": "2026-08-25T18:12:52Z",
-            "open_issues": 51,
+            "open_issues": 50,
             "owner": "Calinou",
             "repo": "awesome-gamedev",
             "stars": 3239,
@@ -1701,7 +1701,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:42:12.354Z",
+    "last_updated": "2026-11-28T22:58:53.884Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎮 📝 A curated list of libGDX resources to help developers make awesome games.",
